@@ -1,6 +1,6 @@
 # Hi, I'm Harshita Srivastava 👋
 
-I am learning to design AI systems that answer from real sources.
+I am designing AI systems that answer from real sources.
 
 ## Featured project
 
